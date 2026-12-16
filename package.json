@@ -1,0 +1,36 @@
+{
+  "name": "ai-agent-core",
+  "version": "0.1.0",
+  "description": "Secure-by-default AI agent core: provider abstraction, MCP trust boundaries, prompt-injection guardrails, PII redaction, and audit logging.",
+  "type": "module",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "demo": "tsx examples/demo.ts",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "@aws-sdk/client-bedrock-runtime": "^3.0.0",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "keywords": [
+    "ai-agent",
+    "mcp",
+    "bedrock",
+    "guardrails",
+    "security",
+    "prompt-injection",
+    "pii",
+    "audit-logging"
+  ],
+  "license": "MIT"
+}
